@@ -1,3 +1,89 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+@theme {
+	--font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Fraunces', ui-serif, Georgia, serif;
+
+	--color-wine-50: #fbf4f5;
+	--color-wine-100: #f5e4e7;
+	--color-wine-200: #e9c3ca;
+	--color-wine-300: #d698a4;
+	--color-wine-500: #a24a5c;
+	--color-wine-600: #8a3447;
+	--color-wine-700: #722a3b;
+	--color-wine-800: #5a2130;
+	--color-wine-900: #3e1621;
+	--color-wine-950: #260c14;
+
+	--color-gold-200: #f1e1b4;
+	--color-gold-300: #e6cb83;
+	--color-gold-400: #d6b05a;
+	--color-gold-500: #c19438;
+
+	--color-cream: #fbf7f2;
+	--color-sand: #f3ece2;
+	--color-ink: #241a1d;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		-webkit-text-size-adjust: 100%;
+	}
+	body {
+		@apply bg-cream font-sans text-ink antialiased;
+		font-size: 1.0625rem;
+		line-height: 1.7;
+	}
+	h1,
+	h2,
+	h3 {
+		@apply font-display text-wine-900;
+		font-optical-sizing: auto;
+		text-wrap: balance;
+		line-height: 1.15;
+	}
+	p {
+		text-wrap: pretty;
+	}
+	:focus-visible {
+		@apply outline-3 outline-offset-2 outline-gold-500;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
+
+@utility container-page {
+	@apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+
+@utility eyebrow {
+	@apply text-sm font-bold tracking-[0.14em] text-wine-600 uppercase;
+}
+
+@utility btn {
+	@apply inline-flex shrink-0 items-center justify-center gap-2 rounded-full whitespace-nowrap px-6 py-3 text-base font-bold transition-colors duration-200;
+}
+
+@utility btn-primary {
+	@apply btn bg-wine-700 text-white hover:bg-wine-800;
+}
+
+@utility btn-gold {
+	@apply btn bg-gold-400 text-wine-950 hover:bg-gold-300;
+}
+
+@utility btn-ghost {
+	@apply btn border-2 border-current hover:bg-white/10;
+}
