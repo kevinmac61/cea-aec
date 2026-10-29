@@ -31,6 +31,17 @@
 	</dl>
 </section>
 
+<section class="container-page pb-16 sm:pb-24">
+	<div class="rounded-3xl border border-wine-100 bg-white p-8 sm:p-10">
+		<h2 class="text-2xl sm:text-3xl">{c.avenue.heading}</h2>
+		<p class="mt-4 max-w-3xl text-lg text-ink/85">{c.avenue.body}</p>
+		<p class="mt-4 text-lg text-ink/85">
+			{c.avenue.linkLead}
+			<a href="https://avenuenb.com" target="_blank" rel="noopener" class="font-bold text-wine-700 underline underline-offset-4 hover:text-wine-900">avenuenb.com</a>.
+		</p>
+	</div>
+</section>
+
 <section class="bg-sand py-16 sm:py-24">
 	<div class="container-page">
 		<h2 class="text-3xl sm:text-4xl">{c.teamHeading}</h2>

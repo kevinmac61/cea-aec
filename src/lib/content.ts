@@ -49,6 +49,7 @@ export type Content = {
 		heading: string;
 		body: string[];
 		stats: { value: string; label: string }[];
+		avenue: { heading: string; body: string; linkLead: string };
 		teamHeading: string;
 		team: Person[];
 		funding: string;
@@ -214,6 +215,11 @@ const en: Content = {
 			{ value: '$0', label: 'No cost to either the job seeker or the employer' },
 			{ value: 'EN · FR', label: 'Services in both official languages' }
 		],
+		avenue: {
+			heading: 'Proud Member of avenueNB Cooperative',
+			body: 'As part of our commitment to building an inclusive workforce, the Community Employment Agency is proud to be one of the 22 original founding member agencies of the avenueNB Cooperative, established in April 2022. As part of this collaborative network, our shared pursuit is to break down barriers and increase the employment rate of persons with a disability in New Brunswick.',
+			linkLead: 'Learn more at'
+		},
 		teamHeading: 'Our team',
 		team: [
 			{
@@ -436,6 +442,11 @@ const fr: Content = {
 			{ value: '0 $', label: 'Gratuit pour les chercheurs d’emploi et les employeurs' },
 			{ value: 'FR · EN', label: 'Services dans les deux langues officielles' }
 		],
+		avenue: {
+			heading: 'Fier membre de la Coopérative avenueNB',
+			body: 'Dans le cadre de notre engagement à bâtir une main-d’œuvre inclusive, l’Agence d’Emploi Communautaire est fière d’être l’une des 22 agences membres fondatrices de la Coopérative avenueNB, créée en avril 2022. Au sein de ce réseau collaboratif, notre objectif commun est d’éliminer les obstacles et d’augmenter le taux d’emploi des personnes en situation de handicap au Nouveau-Brunswick.',
+			linkLead: 'Pour en savoir plus, visitez'
+		},
 		teamHeading: 'Notre équipe',
 		team: [
 			{
