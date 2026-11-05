@@ -1,5 +1,4 @@
 <script lang="ts">
-	import warehouse from '#lib/assets/img/warehouse.jpg?enhanced';
 	import CtaBand from '#lib/components/CtaBand.svelte';
 	import Icon from '#lib/components/Icon.svelte';
 	import { content } from '#lib/content.js';
@@ -55,9 +54,10 @@
 <section class="container-page grid gap-12 py-20 sm:py-28 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
 	<div class="relative min-w-0">
 		<enhanced:img
-			src={warehouse}
+			src="../../assets/img/warehouse-team.jpg?w=1400;700"
 			alt=""
-			class="aspect-square w-full max-w-md rounded-[2rem] object-cover shadow-xl shadow-wine-900/10"
+			sizes="(max-width: 500px) 150vw, 672px"
+			class="aspect-square w-full max-w-md rounded-[2rem] object-cover object-[20%_center] shadow-xl shadow-wine-900/10"
 		/>
 	</div>
 	<div class="min-w-0 self-center">
