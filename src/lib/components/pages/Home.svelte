@@ -1,5 +1,4 @@
 <script lang="ts">
-	import heroTeam from '#lib/assets/img/hero-team.jpg?enhanced';
 	import warehouse from '#lib/assets/img/warehouse.jpg?enhanced';
 	import CtaBand from '#lib/components/CtaBand.svelte';
 	import Icon from '#lib/components/Icon.svelte';
@@ -10,43 +9,45 @@
 	const c = $derived(content[lang].home);
 </script>
 
-<section class="relative overflow-hidden">
+<section class="relative flex min-h-[80vh] items-center overflow-hidden bg-wine-950">
+	<!-- Mirrored so the subject stands on the right, clear of the text. -->
+	<enhanced:img
+		src="../../assets/img/hero-warehouse.jpg?w=2560;1600;1024"
+		alt=""
+		sizes="100vw"
+		class="absolute inset-0 size-full -scale-x-100 object-cover object-top opacity-90"
+		fetchpriority="high"
+	/>
 	<div
-		class="pointer-events-none absolute top-0 right-0 h-full w-1/2 bg-sand max-lg:hidden"
+		class="absolute inset-0 bg-gradient-to-r from-wine-950 via-wine-950/85 to-wine-950/60 lg:from-25% lg:via-wine-950/70 lg:via-50% lg:to-transparent lg:to-80%"
 		aria-hidden="true"
 	></div>
-	<div class="container-page relative grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-2 lg:gap-16">
-		<div>
-			<p class="eyebrow">{c.eyebrow}</p>
-			<h1 class="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]">{c.headline}</h1>
-			<p class="mt-6 max-w-xl text-lg text-ink/80">{c.intro}</p>
-			<div class="mt-9 flex flex-wrap gap-3">
-				<a href={href(lang, 'employers')} class="btn-primary">{c.ctaEmployers}<Icon name="arrow" /></a>
-				<a href={href(lang, 'jobSeekers')} class="btn border-2 border-wine-700 text-wine-800 hover:bg-wine-50">
+
+	<div class="container-page relative py-20">
+		<div class="max-w-xl">
+			<p class="text-sm font-bold tracking-[0.14em] text-gold-300 uppercase">{c.eyebrow}</p>
+			<h1 class="mt-5 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+				{c.headline}
+				<span class="text-gold-300">{c.headlineAccent}</span>
+			</h1>
+			<p class="mt-8 text-lg leading-relaxed text-white/85 sm:text-xl">{c.intro}</p>
+			<div class="mt-10 flex flex-wrap gap-4">
+				<a
+					href={href(lang, 'employers')}
+					class="btn-gold px-8 py-4 shadow-lg shadow-gold-400/20 transition-transform hover:scale-105"
+				>
+					{c.ctaEmployers}<Icon name="arrow" />
+				</a>
+				<a
+					href={href(lang, 'jobSeekers')}
+					class="btn border border-white/20 bg-white/10 px-8 py-4 text-white backdrop-blur-md hover:bg-white/20"
+				>
 					{c.ctaJobSeekers}
 				</a>
 			</div>
-		</div>
-
-		<div class="relative mx-auto w-full max-w-lg min-w-0">
-			<div
-				class="absolute -top-6 -left-6 size-28 rotate-45 rounded-2xl border-2 border-gold-400"
-				aria-hidden="true"
-			></div>
-			<enhanced:img
-				src={heroTeam}
-				alt=""
-				class="relative aspect-[4/3.4] w-full rounded-[2rem] object-cover object-[30%_center] shadow-2xl shadow-wine-900/20"
-				fetchpriority="high"
-			/>
-			<div
-				class="absolute -bottom-6 left-6 flex items-center gap-3 rounded-2xl bg-white px-5 py-4 shadow-xl shadow-wine-900/10 sm:-left-8"
-			>
-				<span class="grid size-10 place-items-center rounded-full bg-gold-200 text-wine-800">
-					<Icon name="check" />
-				</span>
-				<span class="max-w-52 text-sm leading-snug font-bold text-wine-900">{ui[lang].noCost}</span>
-			</div>
+			<p class="mt-8 flex items-center gap-2 text-sm font-bold text-white/85">
+				<Icon name="check" class="size-5 shrink-0 text-gold-300" />{ui[lang].noCost}
+			</p>
 		</div>
 	</div>
 </section>

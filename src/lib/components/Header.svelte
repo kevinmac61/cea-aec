@@ -13,7 +13,7 @@
 	afterNavigate(() => (open = false));
 </script>
 
-<header class="sticky top-0 z-40 border-b border-wine-100 bg-cream/90 backdrop-blur-md">
+<header class="sticky top-0 z-40 border-b border-wine-100 bg-white">
 	<div class="hidden bg-wine-900 text-sm text-wine-100 md:block">
 		<div class="container-page flex h-9 items-center justify-between">
 			<span>{t.noCost}</span>
@@ -28,7 +28,7 @@
 		</div>
 	</div>
 
-	<div class="container-page flex h-20 items-center justify-between gap-4">
+	<div class="container-page flex h-24 items-center justify-between gap-4">
 		<a href={href(lang, 'home')} class="min-w-0 rounded-md">
 			<Logo {lang} />
 		</a>
@@ -41,8 +41,8 @@
 							href={href(lang, key)}
 							aria-current={key === current ? 'page' : undefined}
 							class={[
-								'rounded-full px-4 py-2 font-bold transition-colors',
-								key === current ? 'bg-wine-100 text-wine-800' : 'text-ink/80 hover:bg-wine-50 hover:text-wine-800'
+								'rounded-lg px-3 py-2 text-lg font-bold transition-colors hover:bg-wine-50',
+								key === current ? 'text-wine-700' : 'text-ink/80 hover:text-wine-700'
 							]}
 						>
 							{t.pages[key]}
@@ -78,7 +78,7 @@
 	</div>
 
 	{#if open}
-		<nav id="mobile-nav" aria-label="Main" class="border-t border-wine-100 bg-cream lg:hidden">
+		<nav id="mobile-nav" aria-label="Main" class="border-t border-wine-100 bg-white lg:hidden">
 			<ul class="container-page flex flex-col py-3">
 				{#each nav as key (key)}
 					<li>

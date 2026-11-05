@@ -9,6 +9,7 @@ export type Content = {
 		description: string;
 		eyebrow: string;
 		headline: string;
+		headlineAccent: string;
 		intro: string;
 		ctaEmployers: string;
 		ctaJobSeekers: string;
@@ -80,7 +81,8 @@ const en: Content = {
 		description:
 			'Community Employment Agency (CEA), a division of METS Inc., provides supported employment services to persons diagnosed with intellectual disabilities and persons with brain injury.',
 		eyebrow: 'Community Employment Agency (CEA) · a division of METS Inc.',
-		headline: 'Connecting individuals and business leaders throughout the southeast region of New Brunswick.',
+		headline: 'Connecting individuals and business leaders',
+		headlineAccent: 'throughout the southeast region of New Brunswick.',
 		intro:
 			'Provides supported employment services to persons diagnosed with “Intellectual Disabilities” (including those considered slow learners) as well as persons with “Brain Injury”.',
 		ctaEmployers: 'I’m an employer',
@@ -307,8 +309,8 @@ const fr: Content = {
 		description:
 			'L’Agence d’Emploi Communautaire (AEC), une division de METS, Inc., offre des services d’emploi assisté pour les personnes ayant un diagnostic de déficience intellectuelle ou un traumatisme crânien.',
 		eyebrow: 'Agence d’Emploi Communautaire (AEC) · une division de METS, Inc.',
-		headline:
-			'Mettant les individus en relation avec des dirigeants d’entreprise partout dans la région sud-est au Nouveau-Brunswick.',
+		headline: 'Mettant les individus en relation avec des dirigeants d’entreprise',
+		headlineAccent: 'partout dans la région sud-est au Nouveau-Brunswick.',
 		intro:
 			'Nous offrons des services d’emploi assisté pour les personnes ayant un diagnostic de déficience intellectuelle (y compris celles ayant un retard d’apprentissage ou un traumatisme crânien) et qui peuvent réussir dans un milieu de travail si elles bénéficiaient d’un soutien à court terme.',
 		ctaEmployers: 'Je suis employeur',
