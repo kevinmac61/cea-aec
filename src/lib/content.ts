@@ -7,7 +7,6 @@ export type Content = {
 	home: {
 		title: string;
 		description: string;
-		eyebrow: string;
 		headline: string;
 		headlineAccent: string;
 		intro: string;

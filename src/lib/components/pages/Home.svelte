@@ -23,8 +23,7 @@
 
 	<div class="container-page relative py-20">
 		<div class="max-w-xl">
-			<p class="text-sm font-bold tracking-[0.14em] text-gold-300 uppercase">{c.eyebrow}</p>
-			<h1 class="mt-5 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+			<h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
 				{c.headline}
 				<span class="text-gold-300">{c.headlineAccent}</span>
 			</h1>
