@@ -9,12 +9,11 @@
 </script>
 
 <section class="relative flex min-h-[80vh] items-center overflow-hidden bg-wine-950">
-	<!-- Mirrored so the subject stands on the right, clear of the text. -->
 	<enhanced:img
-		src="../../assets/img/hero-warehouse.jpg?w=2560;1600;1024"
+		src="../../assets/img/hero-warehouse-aisle.jpg?w=2560;1600;1024"
 		alt=""
-		sizes="100vw"
-		class="absolute inset-0 size-full -scale-x-100 object-cover object-top opacity-90"
+		sizes="(min-width: 1024px) 130vw, 100vw"
+		class="absolute inset-0 size-full max-w-none object-cover object-[50%_70%] opacity-90 lg:w-[130%]"
 		fetchpriority="high"
 	/>
 	<div

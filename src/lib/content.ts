@@ -80,7 +80,7 @@ const en: Content = {
 		title: 'Community Employment Agency – Supported Employment in Southeast New Brunswick',
 		description:
 			'Community Employment Agency (CEA), a division of METS Inc., provides supported employment services to persons diagnosed with intellectual disabilities and persons with brain injury.',
-		eyebrow: 'Community Employment Agency (CEA) · a division of METS Inc.',
+		/* eyebrow: 'Community Employment Agency (CEA) · a division of METS Inc.', */
 		headline: 'Connecting individuals and business leaders',
 		headlineAccent: 'throughout the southeast region of New Brunswick.',
 		intro:
@@ -308,7 +308,7 @@ const fr: Content = {
 		title: 'Agence d’Emploi Communautaire – Emploi assisté dans le sud-est du Nouveau-Brunswick',
 		description:
 			'L’Agence d’Emploi Communautaire (AEC), une division de METS, Inc., offre des services d’emploi assisté pour les personnes ayant un diagnostic de déficience intellectuelle ou un traumatisme crânien.',
-		eyebrow: 'Agence d’Emploi Communautaire (AEC) · une division de METS, Inc.',
+		/* eyebrow: 'Agence d’Emploi Communautaire (AEC) · une division de METS, Inc.', */
 		headline: 'Mettant les individus en relation avec des dirigeants d’entreprise',
 		headlineAccent: 'partout dans la région sud-est au Nouveau-Brunswick.',
 		intro:
