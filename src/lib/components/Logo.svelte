@@ -27,6 +27,6 @@
 		<span class={['font-display text-base font-semibold sm:text-lg', inverse ? 'text-white' : 'text-wine-900']}>
 			{t.siteName}
 		</span>
-		<span class={['text-xs', inverse ? 'text-wine-200' : 'text-wine-600']}>{t.parent}</span>
+		<span class={['text-xs', inverse ? 'text-wine-200' : 'text-wine-600 max-[340px]:hidden']}>{t.parent}</span>
 	</span>
 </span>

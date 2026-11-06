@@ -57,9 +57,9 @@
 				href={href(other, current)}
 				hreflang={other}
 				lang={other}
-				class="flex items-center gap-1.5 rounded-full border border-wine-200 px-4 py-2 text-sm font-bold text-wine-800 hover:bg-wine-50"
+				class="flex items-center gap-1.5 rounded-full border border-wine-200 px-4 py-2 text-sm font-bold text-wine-800 hover:bg-wine-50 max-[374px]:px-3"
 			>
-				<Icon name="globe" class="size-4" />
+				<Icon name="globe" class="size-4 max-[374px]:hidden" />
 				<span class="max-sm:hidden">{t.otherLang}</span>
 				<span class="uppercase sm:hidden" aria-hidden="true">{other}</span>
 				<span class="sr-only sm:hidden">{t.otherLang}</span>
