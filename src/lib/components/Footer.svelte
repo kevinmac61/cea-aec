@@ -47,7 +47,13 @@
 		<div
 			class="container-page flex flex-col gap-2 py-6 text-sm text-wine-300 sm:flex-row sm:items-center sm:justify-between"
 		>
-			<p>© {year} {t.rights}</p>
+			<div class="space-y-1">
+				<p>© {year} {t.rights}</p>
+				<p>
+					{t.designCredit}
+					<a href="https://wiseravenmedia.com" class="hover:text-white hover:underline">Wise Raven Media</a>
+				</p>
+			</div>
 			<p class="flex gap-4">
 				<a href={href('en', 'privacy')} lang="en" class="hover:text-white hover:underline">{ui.en.pages.privacy}</a>
 				<a href={href('fr', 'privacy')} lang="fr" class="hover:text-white hover:underline">{ui.fr.pages.privacy}</a>

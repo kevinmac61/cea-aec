@@ -70,6 +70,7 @@ export const ui = {
 		email: 'Email',
 		address: ['290 Main St., Suite B2-1', 'Moncton, NB  E1C 1B9'],
 		rights: 'Community Employment Agency',
+		designCredit: 'Website By',
 		noCost: 'No cost to employers or job seekers'
 	},
 	fr: {
@@ -98,6 +99,7 @@ export const ui = {
 		email: 'Courriel',
 		address: ['290 rue Main, suite B2-1', 'Moncton (N.-B.)  E1C 1B9'],
 		rights: 'Agence d’Emploi Communautaire',
+		designCredit: 'Site Web par',
 		noCost: 'Gratuit pour les employeurs et les chercheurs d’emploi'
 	}
 } satisfies Record<Lang, unknown>;
