@@ -19,9 +19,9 @@
 			stroke="#d6b05a"
 			stroke-width="1.2"
 		/>
-		<text x="24" y="22.5" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="8.5" font-weight="600" fill="#f1e1b4">CEA</text>
+		<text x="24" y="22.5" text-anchor="middle" font-family="'Fraunces Variable', Georgia, serif" font-size="8.5" font-weight="600" fill="#f1e1b4">CEA</text>
 		<line x1="15" y1="24.6" x2="33" y2="24.6" stroke="#d6b05a" stroke-width="0.8" />
-		<text x="24" y="32" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="8.5" font-weight="600" fill="#f1e1b4">AEC</text>
+		<text x="24" y="32" text-anchor="middle" font-family="'Fraunces Variable', Georgia, serif" font-size="8.5" font-weight="600" fill="#f1e1b4">AEC</text>
 	</svg>
 	<span class="flex flex-col leading-tight">
 		<span class={['font-display text-base font-semibold sm:text-lg', inverse ? 'text-white' : 'text-wine-900']}>
