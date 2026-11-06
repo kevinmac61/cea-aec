@@ -7,7 +7,7 @@
 	import { page } from '$app/state';
 	import Footer from '#lib/components/Footer.svelte';
 	import Header from '#lib/components/Header.svelte';
-	import { href, langFromPath, ui } from '#lib/i18n.js';
+	import { absoluteUrl, langFromPath, ui } from '#lib/i18n.js';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
@@ -19,8 +19,9 @@
 <svelte:head>
 	<link rel="icon" href={favicon} />
 	{#if page.data.key}
-		<link rel="alternate" hreflang="en" href={href('en', page.data.key)} />
-		<link rel="alternate" hreflang="fr" href={href('fr', page.data.key)} />
+		<link rel="alternate" hreflang="en" href={absoluteUrl('en', page.data.key)} />
+		<link rel="alternate" hreflang="fr" href={absoluteUrl('fr', page.data.key)} />
+		<link rel="alternate" hreflang="x-default" href={absoluteUrl('en', page.data.key)} />
 	{/if}
 </svelte:head>
 

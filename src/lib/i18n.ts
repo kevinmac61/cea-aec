@@ -28,6 +28,14 @@ export function href(lang: Lang, key: PageKey) {
 	return path.endsWith('/') ? path : `${path}/`;
 }
 
+export const siteUrl = 'https://cea-aec.ca';
+
+/** Full production URL of a page, for canonical, hreflang, social and sitemap use. */
+export function absoluteUrl(lang: Lang, key: PageKey) {
+	const slug = slugs[lang][key];
+	return `${siteUrl}/${slug ? `${slug}/` : ''}`;
+}
+
 export function lookup(slug: string): { lang: Lang; key: PageKey } | undefined {
 	for (const lang of ['en', 'fr'] as const) {
 		for (const [key, value] of Object.entries(slugs[lang])) {
