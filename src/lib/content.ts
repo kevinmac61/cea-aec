@@ -217,8 +217,8 @@ const en: Content = {
 			{ value: 'EN · FR', label: 'Services in both official languages' }
 		],
 		avenue: {
-			heading: 'Proud Member of avenueNB Cooperative',
-			body: 'As part of our commitment to building an inclusive workforce, the Community Employment Agency is proud to be one of the 22 original founding member agencies of the avenueNB Cooperative, established in April 2022. As part of this collaborative network, our shared pursuit is to break down barriers and increase the employment rate of persons with a disability in New Brunswick.',
+			heading: 'Proud Member of AvenueNB Cooperative',
+			body: 'As part of our commitment to building an inclusive workforce, the Community Employment Agency is proud to be one of the 22 original founding member agencies of the AvenueNB Cooperative, established in April 2022. As part of this collaborative network, our shared pursuit is to break down barriers and increase the employment rate of persons with a disability in New Brunswick.',
 			linkLead: 'Learn more at'
 		},
 		teamHeading: 'Our team',
