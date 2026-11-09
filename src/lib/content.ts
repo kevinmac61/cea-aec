@@ -67,7 +67,10 @@ export type Content = {
 			message: string;
 			required: string;
 			submit: string;
+			sending: string;
 			note: string;
+			success: string;
+			error: string;
 		};
 		officeHeading: string;
 	};
@@ -265,7 +268,10 @@ const en: Content = {
 			message: 'Your Message',
 			required: 'required',
 			submit: 'Send message',
-			note: 'Sending opens your email app with your message ready to go.'
+			sending: 'Sending…',
+			note: 'Your message goes straight to our office.',
+			success: 'Thank you — your message has been sent. We will get back to you soon.',
+			error: 'Sorry, your message could not be sent. Please try again, or email us directly.'
 		},
 		officeHeading: 'Office Location'
 	},
@@ -493,7 +499,10 @@ const fr: Content = {
 			message: 'Votre message',
 			required: 'requis',
 			submit: 'Envoyer',
-			note: 'L’envoi ouvre votre application de courriel avec votre message prêt à partir.'
+			sending: 'Envoi en cours…',
+			note: 'Votre message est transmis directement à notre bureau.',
+			success: 'Merci — votre message a été envoyé. Nous vous répondrons sous peu.',
+			error: 'Désolé, votre message n’a pas pu être envoyé. Veuillez réessayer ou nous écrire directement.'
 		},
 		officeHeading: 'Nos bureaux'
 	},

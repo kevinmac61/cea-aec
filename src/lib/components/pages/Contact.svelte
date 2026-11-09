@@ -9,16 +9,32 @@
 	const t = $derived(ui[lang]);
 	const mapUrl = 'https://www.google.com/maps/search/?api=1&query=290+Main+St+Moncton+NB+E1C+1B9';
 
-	let name = $state('');
-	let email = $state('');
-	let subject = $state('');
-	let message = $state('');
+	// Web3Forms access keys are public by design: they only allow sending to the inbox they were issued for.
+	const endpoint = 'https://api.web3forms.com/submit';
+	const accessKey = 'a74a9a96-c7a9-4fbe-8d45-bce14fbd099f';
 
-	// There is no mail backend yet, so hand the message to the visitor's email client.
-	function send(event: SubmitEvent) {
+	let status = $state<'idle' | 'sending' | 'success' | 'error'>('idle');
+
+	// Without JavaScript the form posts straight to Web3Forms; with it, we stay on the page and show the result.
+	async function send(event: SubmitEvent) {
 		event.preventDefault();
-		const body = `${message}\n\n— ${name} <${email}>`;
-		window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(subject || name)}&body=${encodeURIComponent(body)}`;
+		const form = event.currentTarget as HTMLFormElement;
+		const data = Object.fromEntries(new FormData(form));
+		if (!data.subject) data.subject = `Website message from ${data.name}`;
+		status = 'sending';
+		try {
+			const res = await fetch(endpoint, {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+				body: JSON.stringify(data)
+			});
+			const json = await res.json();
+			if (!res.ok || !json.success) throw new Error(json.message);
+			status = 'success';
+			form.reset();
+		} catch {
+			status = 'error';
+		}
 	}
 
 	const field =
@@ -28,29 +44,49 @@
 <PageHero title={c.title} lead={c.lead} />
 
 <section class="container-page grid gap-8 py-16 sm:py-20 lg:grid-cols-[1.25fr_1fr]">
-	<form onsubmit={send} class="rounded-3xl bg-white p-7 ring-1 ring-wine-100 sm:p-10">
+	<form
+		action={endpoint}
+		method="POST"
+		onsubmit={send}
+		class="rounded-3xl bg-white p-7 ring-1 ring-wine-100 sm:p-10"
+	>
+		<input type="hidden" name="access_key" value={accessKey} />
+		<input type="hidden" name="from_name" value="cea-aec.ca" />
+		<!-- Honeypot: Web3Forms drops submissions where this is checked. -->
+		<input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
 		<div class="grid gap-5 sm:grid-cols-2">
 			<label class="block font-bold text-wine-900">
 				{c.form.name} <span class="font-normal text-ink/60">({c.form.required})</span>
-				<input bind:value={name} required autocomplete="name" class={field} />
+				<input name="name" required autocomplete="name" class={field} />
 			</label>
 			<label class="block font-bold text-wine-900">
 				{c.form.email} <span class="font-normal text-ink/60">({c.form.required})</span>
-				<input bind:value={email} type="email" required autocomplete="email" class={field} />
+				<input name="email" type="email" required autocomplete="email" class={field} />
 			</label>
 		</div>
 		<label class="mt-5 block font-bold text-wine-900">
 			{c.form.subject}
-			<input bind:value={subject} class={field} />
+			<input name="subject" class={field} />
 		</label>
 		<label class="mt-5 block font-bold text-wine-900">
-			{c.form.message}
-			<textarea bind:value={message} rows="6" class={field}></textarea>
+			{c.form.message} <span class="font-normal text-ink/60">({c.form.required})</span>
+			<textarea name="message" required rows="6" class={field}></textarea>
 		</label>
 		<div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-			<button type="submit" class="btn-primary">{c.form.submit}<Icon name="arrow" /></button>
+			<button type="submit" class="btn-primary" disabled={status === 'sending'}>
+				{status === 'sending' ? c.form.sending : c.form.submit}<Icon name="arrow" />
+			</button>
 			<p class="text-sm text-ink/60">{c.form.note}</p>
 		</div>
+		<p aria-live="polite" class="mt-5 empty:hidden">
+			{#if status === 'success'}
+				<span class="block rounded-xl bg-wine-50 px-4 py-3 font-bold text-wine-900">{c.form.success}</span>
+			{:else if status === 'error'}
+				<span class="block rounded-xl bg-red-50 px-4 py-3 font-bold text-red-800">
+					{c.form.error} <a href="mailto:{contact.email}" class="underline">{contact.email}</a>
+				</span>
+			{/if}
+		</p>
 	</form>
 
 	<aside class="flex flex-col gap-4">
