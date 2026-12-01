@@ -1,0 +1,18 @@
+{
+  "title": "Contactez",
+  "description": "Communiquez avec l’Agence d’Emploi Communautaire à Moncton, au Nouveau-Brunswick.",
+  "lead": "Que vous soyez employeur ou chercheur d’emploi, nous serons heureux de vous entendre.",
+  "form": {
+    "name": "Votre nom",
+    "email": "Courriel",
+    "subject": "Sujet",
+    "message": "Votre message",
+    "required": "requis",
+    "submit": "Envoyer",
+    "sending": "Envoi en cours…",
+    "note": "Votre message est transmis directement à notre bureau.",
+    "success": "Merci — votre message a été envoyé. Nous vous répondrons sous peu.",
+    "error": "Désolé, votre message n’a pas pu être envoyé. Veuillez réessayer ou nous écrire directement."
+  },
+  "officeHeading": "Nos bureaux"
+}

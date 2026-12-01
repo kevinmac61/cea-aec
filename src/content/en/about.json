@@ -1,0 +1,64 @@
+{
+  "title": "About",
+  "description": "Since the early 1980s, the Community Employment Agency has provided supported employment services to the Greater Moncton business community.",
+  "heading": "Community Employment Agency (CEA)",
+  "body": [
+    "The Community Employment Agency (CEA) is a division of Moncton Employment & Training Services Inc. which provides supported employment services to persons with intellectual disabilities (including those considered slow learners) and persons with brain injury.",
+    "The Community Employment Agency has been providing supported employment services to the Greater Moncton Business Community since the early 1980’s. In 2003, CEA expanded its services to include the south east region of New Brunswick and partners with inclusive employers to help fill their personnel and labour needs. CEA works with employers and individuals to ensure long term success. All of our services, including Job Coach supports are at no cost to either the job seeker or the employer. CEA offers services in both official languages.",
+    "We are success oriented, providing services which generate positive long term outcomes for both employers and job seekers."
+  ],
+  "stats": [
+    {
+      "value": "1980s",
+      "label": "Serving Greater Moncton since the early 1980’s"
+    },
+    {
+      "value": "2003",
+      "label": "Expanded to the south east region of New Brunswick"
+    },
+    {
+      "value": "$0",
+      "label": "No cost to either the job seeker or the employer"
+    },
+    {
+      "value": "EN · FR",
+      "label": "Services in both official languages"
+    }
+  ],
+  "avenue": {
+    "heading": "Proud Member of AvenueNB Cooperative",
+    "body": "As part of our commitment to building an inclusive workforce, the Community Employment Agency is proud to be one of the 22 original founding member agencies of the AvenueNB Cooperative, established in April 2022. As part of this collaborative network, our shared pursuit is to break down barriers and increase the employment rate of persons with a disability in New Brunswick.",
+    "linkLead": "Learn more at"
+  },
+  "teamHeading": "Our team",
+  "team": [
+    {
+      "name": "Joanne Cormier",
+      "role": "Manager",
+      "photo": "/src/lib/assets/img/team/joanne-cormier.jpg",
+      "bio": [
+        "As Manager of the Community Employment Agency, Joanne brings over 20 years of experience working with Moncton Employment & Training Services, Inc. As a Human Service Counselor, and previously the Manager of METS Employment Basics department, Joanne brings a wealth of knowledge and experience in providing training and supports to individuals with disabilities in our community."
+      ]
+    },
+    {
+      "name": "Julie Doherty",
+      "role": "Job Developer",
+      "photo": "/src/lib/assets/img/team/julie-doherty.jpg",
+      "bio": [
+        "As the Job Developer for the Community Employment Agency (CEA), Julie connects individuals and employers across the southeast region of New Brunswick. She works closely with both parties to meet employment needs and support successful, sustainable outcomes. Julie has been a staff member of Moncton Employment and Training Services, Inc. for over a decade, the parent organization of CEA, bringing deep organizational knowledge to her role. With over 20 years of experience in the human services field, Julie brings unmatched passion, commitment, and energy. She is especially enthusiastic about educating employers on the value of hiring persons with disabilities and collaborating with all stakeholders to ensure long-term success."
+      ]
+    },
+    {
+      "name": "Emily Jeffries",
+      "role": "Employment Counsellor",
+      "photo": "/src/lib/assets/img/team/emily-jeffries.jpg",
+      "bio": [
+        "As the Employment Counsellor for the Community Employment Agency (CEA), Emily brings to this position 20+ years within the Human Service field, supporting individuals within various departments throughout Moncton Employment & Training Services. Emily assists individuals of the service in employment counselling reviewing and identifying interests, strengths, abilities, support needs and skills. She also assists in all aspect of the employment action plan as needed. Emily supports individuals to discover their work preferences, helping individuals explore career choices and exploring various types of employment.",
+        "Her current role as Employment Counsellor has given her the opportunity to continue to develop professional relationships with clients, stakeholders and other agencies, working with a team who shares a common vision for excellence in employment for people with disabilities."
+      ]
+    }
+  ],
+  "funding": "Funded by the Government of Canada and the Province of New Brunswick through the Canada-New Brunswick Labour Market Agreements.",
+  "members": "Proud Members",
+  "division": "A division of METS Inc."
+}

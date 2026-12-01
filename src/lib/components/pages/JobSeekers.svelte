@@ -14,7 +14,7 @@
 
 <section class="container-page -mt-8 relative z-10">
 	<a
-		href={asset(c.form.file)}
+		href={asset(c.form.file as Parameters<typeof asset>[0])}
 		download
 		class="group flex flex-col gap-4 rounded-3xl bg-gold-300 p-6 shadow-xl shadow-wine-900/10 transition hover:bg-gold-200 sm:flex-row sm:items-center sm:justify-between sm:p-8"
 	>

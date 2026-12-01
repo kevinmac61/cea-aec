@@ -1,18 +1,20 @@
 <script lang="ts">
 	import caseLogo from '#lib/assets/img/case-logo.png?enhanced';
-	import emily from '#lib/assets/img/emily-jeffries.jpg?enhanced';
-	import govCanada from '#lib/assets/img/gov-canada.jpg?enhanced';
+		import govCanada from '#lib/assets/img/gov-canada.jpg?enhanced';
 	import govNb from '#lib/assets/img/gov-nb.png?enhanced';
-	import joanne from '#lib/assets/img/joanne-cormier.jpg?enhanced';
-	import julie from '#lib/assets/img/julie-doherty.jpg?enhanced';
-	import metsLogo from '#lib/assets/img/mets-logo.jpg?enhanced';
+		import metsLogo from '#lib/assets/img/mets-logo.jpg?enhanced';
 	import PageHero from '#lib/components/PageHero.svelte';
 	import { content } from '#lib/content.js';
 	import type { Lang } from '#lib/i18n.js';
+	import type { Picture } from '@sveltejs/enhanced-img';
 
 	let { lang }: { lang: Lang } = $props();
 	const c = $derived(content[lang].about);
-	const photos = { joanne, julie, emily };
+	// Team photos are uploaded through Pages CMS into this folder; content stores the path.
+	const photos: Record<string, Picture> = import.meta.glob(
+		'/src/lib/assets/img/team/*.{jpg,jpeg,png,webp,avif}',
+		{ eager: true, import: 'default', query: { enhanced: true } }
+	);
 </script>
 
 <PageHero eyebrow={c.title} title={c.heading} lead={c.body[0]} />
@@ -49,11 +51,13 @@
 			{#each c.team as person (person.name)}
 				<li class="flex flex-col rounded-3xl bg-white p-7 ring-1 ring-wine-100">
 					<div class="flex items-center gap-4">
-						<enhanced:img
-							src={photos[person.photo]}
-							alt={person.name}
-							class="size-20 shrink-0 rounded-2xl object-cover object-top ring-4 ring-wine-50"
-						/>
+						{#if photos[person.photo]}
+							<enhanced:img
+								src={photos[person.photo]}
+								alt={person.name}
+								class="size-20 shrink-0 rounded-2xl object-cover object-top ring-4 ring-wine-50"
+							/>
+						{/if}
 						<div>
 							<h3 class="text-xl">{person.name}</h3>
 							<p class="text-sm font-bold text-wine-600">{person.role}</p>

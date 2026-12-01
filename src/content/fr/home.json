@@ -1,0 +1,43 @@
+{
+  "title": "Agence d’Emploi Communautaire – Emploi assisté dans le sud-est du Nouveau-Brunswick",
+  "description": "L’Agence d’Emploi Communautaire (AEC), une division de METS, Inc., offre des services d’emploi assisté pour les personnes ayant un diagnostic de déficience intellectuelle ou un traumatisme crânien.",
+  "headline": "Mettant les individus en relation avec des dirigeants d’entreprise",
+  "headlineAccent": "partout dans la région sud-est au Nouveau-Brunswick.",
+  "intro": "Nous offrons des services d’emploi assisté pour les personnes ayant un diagnostic de déficience intellectuelle (y compris celles ayant un retard d’apprentissage ou un traumatisme crânien) et qui peuvent réussir dans un milieu de travail si elles bénéficiaient d’un soutien à court terme.",
+  "ctaEmployers": "Je suis employeur",
+  "ctaJobSeekers": "Je cherche un emploi",
+  "benefitsHeading": "Quand le milieu de travail favorise l’intégration de tous, tout le monde en profite",
+  "benefitsLead": "le personnel, les cadres, les dirigeants, et les personnes avec un handicap.",
+  "body": [
+    "L’Agence d’emploi communautaire (AEC) peut vous aider à recruter, à former et à retenir des employés en misant sur la diversité et l’inclusion pour combler des postes de niveau d’entrée. Au besoin, un entraineur d’emploi offre sur place des services d’initiation, de formation et de suivi, et ce, sans que vous l’employeur, ayez à payer quoi que ce soit.",
+    "Notre objectif premier est la satisfaction des employeurs. Nous vous garantissons que le travail sera fait selon vos normes.",
+    "Aidez-nous à vous donner accès à cette réserve de main-d’œuvre inexploitée dans votre secteur. Il s’agit d’un scénario avantageux pour tous. C’est tout à fait logique."
+  ],
+  "highlights": [
+    {
+      "title": "Recrutement",
+      "text": "La diversité et l’inclusion pour combler des postes de niveau d’entrée."
+    },
+    {
+      "title": "Formation",
+      "text": "Un entraineur d’emploi offre sur place des services d’initiation et de formation."
+    },
+    {
+      "title": "Rétention",
+      "text": "Des services de suivi pour garantir un niveau constant de satisfaction."
+    }
+  ],
+  "paths": {
+    "employers": {
+      "title": "Employeurs",
+      "text": "Recrutement, formation sur place et suivi — sans frais pour vous, selon vos normes."
+    },
+    "jobSeekers": {
+      "title": "Clientèle",
+      "text": "Évaluation, conseil, recherche d’emploi et soutien sur place — tous les services sont gratuits."
+    },
+    "cta": "En savoir plus"
+  },
+  "closing": "Il s’agit d’un scénario avantageux pour tous. C’est tout à fait logique.",
+  "closingCta": "Contactez-nous"
+}

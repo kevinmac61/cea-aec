@@ -1,0 +1,56 @@
+{
+  "title": "Job Seekers",
+  "description": "Free employment services for persons with intellectual disabilities or brain injury in Kent, Westmorland and Albert counties, New Brunswick.",
+  "lead": "CEA offers a variety of services to assist persons in their employment goals. All services are at no cost to the individual.",
+  "form": {
+    "label": "CEA Referral Form (EN)",
+    "file": "docs/CEA-Referral-form-English.pdf"
+  },
+  "who": {
+    "heading": "Who do we serve?",
+    "body": "Persons diagnosed with “Intellectual Disability” (including those considered slow learners) & persons with “Brain Injury”, who would demonstrate the potential for success within a community employment setting given short term support.",
+    "criteria": [
+      "Be unemployed or underemployed"
+    ]
+  },
+  "location": {
+    "heading": "Location of Services",
+    "body": "Our services are available to individuals residing in the southeast region of New Brunswick, including the counties of Kent, Westmorland and Albert. Persons residing in these areas will have the option of receiving services in their home areas.",
+    "counties": [
+      "Kent",
+      "Westmorland",
+      "Albert"
+    ]
+  },
+  "services": {
+    "heading": "Services Provided",
+    "lead": "CEA offers a variety of services to assist persons in their employment goals. All services are at no cost to the individual.",
+    "items": [
+      {
+        "title": "Vocational Assessment",
+        "text": "A process of determining employment strengths and needs."
+      },
+      {
+        "title": "Employment Counseling",
+        "text": "Career orientation, interview skills, resume development, career decisions, etc."
+      },
+      {
+        "title": "Work Search",
+        "text": "Marketing clients to prospective employers."
+      },
+      {
+        "title": "Job Match",
+        "text": "Individuals are matched to a particular employer dependant upon skills/abilities and requirements of the job."
+      },
+      {
+        "title": "On-Site Support",
+        "text": "One-on-one on-site training is provided by qualified Job Coaches. The duration of on-site support is considered short-term."
+      },
+      {
+        "title": "Employment Maintenance/Monitoring",
+        "text": "Process designed on an individual basis which ensures the stability of the placement and identifies the need for additional training and support."
+      }
+    ]
+  },
+  "cta": "Questions? Get in touch"
+}

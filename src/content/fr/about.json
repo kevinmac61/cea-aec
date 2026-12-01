@@ -1,0 +1,65 @@
+{
+  "title": "À propos",
+  "description": "Depuis le début des années 1980, l’Agence d’Emploi Communautaire offre des services d’aide à l’emploi dans la région du Grand Moncton.",
+  "heading": "Agence d’Emploi Communautaire (AEC)",
+  "body": [
+    "La Community Employment Agency (CEA) est une division de Moncton Employment & Training Services (METS) qui fournit des services d’emploi aux personnes ayant une déficience intellectuelle (y compris celles ayant des difficultés d’apprentissage) et aux personnes ayant subi une lésion cérébrale.",
+    "La CEA offre des services d’aide à l’emploi depuis le début des années 1980. En 2003, elle a étendu ses activités au sud-est du Nouveau-Brunswick et a noué des partenariats avec des employeurs pour les aider à répondre à leurs besoins en main-d’œuvre. La CEA collabore tant avec les employeurs qu’avec les particuliers afin de garantir une réussite durable. Tous nos services sont gratuits, aussi bien pour les chercheurs d’emploi que pour les employeurs. La CEA propose ses services dans les deux langues officielles.",
+    "Axés sur la réussite, nous offrons des services qui génèrent des résultats positifs à long terme pour les employeurs comme pour les chercheurs d’emploi."
+  ],
+  "stats": [
+    {
+      "value": "1980",
+      "label": "Au service du Grand Moncton depuis le début des années 1980"
+    },
+    {
+      "value": "2003",
+      "label": "Expansion au sud-est du Nouveau-Brunswick"
+    },
+    {
+      "value": "0 $",
+      "label": "Gratuit pour les chercheurs d’emploi et les employeurs"
+    },
+    {
+      "value": "FR · EN",
+      "label": "Services dans les deux langues officielles"
+    }
+  ],
+  "avenue": {
+    "heading": "Fier membre de la Coopérative avenueNB",
+    "body": "Dans le cadre de notre engagement à bâtir une main-d’œuvre inclusive, l’Agence d’Emploi Communautaire est fière d’être l’une des 22 agences membres fondatrices de la Coopérative avenueNB, créée en avril 2022. Au sein de ce réseau collaboratif, notre objectif commun est d’éliminer les obstacles et d’augmenter le taux d’emploi des personnes en situation de handicap au Nouveau-Brunswick.",
+    "linkLead": "Pour en savoir plus, visitez"
+  },
+  "teamHeading": "Notre équipe",
+  "team": [
+    {
+      "name": "Joanne Cormier",
+      "role": "Responsable du service",
+      "photo": "/src/lib/assets/img/team/joanne-cormier.jpg",
+      "bio": [
+        "En tant que gestionnaire de l’Agence D’Emploi Communautaire (AEC), Joanne compte plus de 20 ans d’expérience au sein de Moncton Employment & Training Services, Inc. Au cours de sa carrière, elle a travaillé comme conseillère en services à la personne et a également été gestionnaire du service METS Employment Basics. Joanne possède une vaste expérience et de solides connaissances dans l’accompagnement, la formation et le soutien des personnes ayant un handicap au sein de notre communauté."
+      ]
+    },
+    {
+      "name": "Julie Doherty",
+      "role": "Coordonnateur de l’emploi",
+      "photo": "/src/lib/assets/img/team/julie-doherty.jpg",
+      "bio": [
+        "En tant que développeuse d’emploi pour l’AEC (Agence d’Emploi Communautaire), Julie met en relation les personnes et les employeurs dans le sud-est du Nouveau-Brunswick. Elle travaille en étroite collaboration avec les deux parties afin de répondre aux besoins en matière d’emploi et de soutenir des résultats positifs et durables.",
+        "Julie est membre du personnel de Moncton Employment and Training Services, Inc., l’organisme parent de l’AEC, depuis plus de dix ans, ce qui lui apporte une connaissance approfondie de l’organisation dans le cadre de son rôle. Avec plus de 20 ans d’expérience dans le domaine des services à la personne, Julie apporte une passion, un engagement et une énergie inégalés. Elle est particulièrement enthousiaste à l’idée de sensibiliser les employeurs à la valeur de l’embauche de personnes ayant un handicap et de collaborer avec toutes les parties prenantes afin d’assurer une réussite à long terme."
+      ]
+    },
+    {
+      "name": "Emily Jeffries",
+      "role": "Conseiller en emploi",
+      "photo": "/src/lib/assets/img/team/emily-jeffries.jpg",
+      "bio": [
+        "En tant que conseillère en emploi pour la Community Employment Agency (CEA), Emily met à profit plus de vingt ans d’expérience dans le secteur des services à la personne, acquis en soutenant des individus au sein de divers services de Moncton Employment & Training Services. Elle accompagne les usagers dans leur démarche d’orientation professionnelle en examinant et en identifiant leurs intérêts, leurs points forts, leurs aptitudes, leurs besoins de soutien et leurs compétences. Elle apporte également son aide, selon les besoins, à toutes les étapes du plan d’action lié à l’emploi. Emily aide les personnes à cerner leurs préférences professionnelles, à explorer différentes options de carrière ainsi que divers types d’emplois.",
+        "Son poste actuel de conseillère en emploi lui permet de continuer à tisser des liens professionnels avec les clients, les partenaires et d’autres organismes, tout en travaillant au sein d’une équipe qui partage une vision commune : l’excellence en matière d’emploi pour les personnes en situation de handicap."
+      ]
+    }
+  ],
+  "funding": "Financé par le gouvernement du Canada et la province du Nouveau-Brunswick dans le cadre des ententes Canada-Nouveau-Brunswick sur le marché du travail.",
+  "members": "Fiers membres de l’ASCE",
+  "division": "Une division de METS, Inc."
+}

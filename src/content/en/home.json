@@ -1,0 +1,42 @@
+{
+  "title": "Community Employment Agency – Supported Employment in Southeast New Brunswick",
+  "description": "Community Employment Agency (CEA), a division of METS Inc., provides supported employment services to persons diagnosed with intellectual disabilities and persons with brain injury.",
+  "headline": "Connecting individuals and business leaders",
+  "headlineAccent": "throughout the southeast region of New Brunswick.",
+  "intro": "Provides supported employment services to persons diagnosed with “Intellectual Disabilities” (including those considered slow learners) as well as persons with “Brain Injury”.",
+  "ctaEmployers": "I’m an employer",
+  "ctaJobSeekers": "I’m looking for work",
+  "benefitsHeading": "Everyone benefits",
+  "benefitsLead": "from an inclusive working environment, including staff, managers, leaders, and persons with disabilities.",
+  "body": [
+    "The Community Employment Agency (CEA) provides assistance with recruitment, training and retention with a focus on diversity and inclusion to fill entry level positions. As needed, a professional Job Coach provides on-site orientation, training and follow-up services at no cost to you, the employer or your new employee.",
+    "Employer satisfaction is a primary goal. The job will be done to your standards, guaranteed. Let us assist you in accessing this untapped labour market in your area. It’s a win-win scenario for all parties involved. It just makes sense."
+  ],
+  "highlights": [
+    {
+      "title": "Recruitment",
+      "text": "Diversity and inclusion to fill entry level positions."
+    },
+    {
+      "title": "Training",
+      "text": "A professional Job Coach provides on-site orientation and training."
+    },
+    {
+      "title": "Retention",
+      "text": "Follow-up services to ensure consistent employer satisfaction."
+    }
+  ],
+  "paths": {
+    "employers": {
+      "title": "Employers",
+      "text": "Recruitment, on-site training and follow-up — at no cost to you, done to your standards."
+    },
+    "jobSeekers": {
+      "title": "Job Seekers",
+      "text": "Assessment, counselling, job search and on-site support — all at no cost to the individual."
+    },
+    "cta": "Learn more"
+  },
+  "closing": "It’s a win-win scenario for all parties involved. It just makes sense.",
+  "closingCta": "Contact us"
+}

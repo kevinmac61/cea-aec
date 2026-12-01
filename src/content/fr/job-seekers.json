@@ -1,0 +1,54 @@
+{
+  "title": "Clientèle",
+  "description": "Services d’emploi gratuits pour les personnes ayant une déficience intellectuelle ou un traumatisme crânien dans les comtés de Kent, Westmorland et Albert.",
+  "lead": "L’AEC offre divers services pour aider les personnes à atteindre leurs objectifs d’emploi. Tous les services sont gratuits.",
+  "form": {
+    "label": "Formule de demande de services (FR)",
+    "file": "docs/AEC-Formulaire-demande-de-service.pdf"
+  },
+  "who": {
+    "heading": "Qui sont nos clients ?",
+    "body": "Personnes présentant un diagnostic de déficience intellectuelle (y compris celles ayant un retard d’apprentissage ou un traumatisme crânien) et qui auraient la possibilité de réussir dans un milieu de travail si elles bénéficiaient d’un soutien à court terme.",
+    "criteria": []
+  },
+  "location": {
+    "heading": "Emplacement des services",
+    "body": "Nos services sont offerts à tous les clientes et clients qui habitent la région du sud-est du Nouveau-Brunswick, notamment les comtés de Kent, Westmorland et d’Albert. Les personnes résidant dans ces régions peuvent choisir de recevoir des services à l’endroit où ils habitent.",
+    "counties": [
+      "Kent",
+      "Westmorland",
+      "Albert"
+    ]
+  },
+  "services": {
+    "heading": "Services offerts",
+    "lead": "L’AEC offre divers services pour aider les personnes à atteindre leurs objectifs d’emploi. Tous les services sont gratuits.",
+    "items": [
+      {
+        "title": "Évaluation professionnelle",
+        "text": "Un processus visant à déterminer les forces et les besoins en matière d’emploi."
+      },
+      {
+        "title": "Conseil d’emploi",
+        "text": "Orientation de carrière, techniques d’entrevue, rédaction de curriculum vitae, choix de carrière, etc."
+      },
+      {
+        "title": "Recherche d’emploi",
+        "text": "Présenter les clients aux employeurs potentiels."
+      },
+      {
+        "title": "Jumelage d’emploi",
+        "text": "Les personnes sont jumelées à un employeur particulier en fonction de leurs compétences, leurs aptitudes et des exigences de l’emploi."
+      },
+      {
+        "title": "Soutien sur place",
+        "text": "Un Entraineur d’emploi donne une formation individuelle sur place. Il s’agit d’un soutien à court terme."
+      },
+      {
+        "title": "Maintien de l’emploi et supervision",
+        "text": "Un processus conçu sur une base individuelle qui permet d’assurer un placement stable et de reconnaître le besoin d’une formation et d’un soutien additionnel."
+      }
+    ]
+  },
+  "cta": "Des questions ? Contactez-nous"
+}
