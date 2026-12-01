@@ -16,8 +16,10 @@ media:
 settings:
   content:
     merge: true
+  # Commits are authored by the Pages CMS bot (the default), not the editor, so the
+  # client's email stays out of this public repo's history.
   commit:
-    identity: user
+    identity: app
 
 components:
   seoTitle:
